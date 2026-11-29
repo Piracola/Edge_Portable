@@ -17,7 +17,7 @@
 
 ## 项目简介
 
-本项目由 [ChromiumPortable](https://github.com/Piracola/ChromiumPortable) 每天定时检查 Microsoft 官方 Edge 离线安装包更新，发现新版本后向本仓库派发构建，再由 GitHub Actions 集成 Chrome++ 并封装为便携版，同时提供 x64 与 ARM64 两种架构。目前只构建 Stable 渠道，以后扩展其他渠道时会继续放在同一套流程里维护。
+本项目由 [ChromiumPortable](https://github.com/Piracola/ChromiumPortable) 每天定时检查 Microsoft 官方 Edge 离线安装包更新，发现新版本后向本仓库派发构建，再由 GitHub Actions 集成 Chrome++ 并封装为便携版，同时提供 x64 与 ARM64 两种架构。渠道覆盖 Stable / Beta / Dev 三个，全部放在同一套流程里维护；Beta 与 Dev 的安装包由微软 CDP 接口按渠道直接取，不经过版本兜底查询（那个仓库按版本发 Release，最新版不一定是 Stable）。
 
 项目预配置了自定义增强功能，具体配置请查看 `chrome++.ini`。
 
@@ -25,7 +25,7 @@
 
 ## 快速开始
 
-1. 从 [Releases](https://github.com/Piracola/Edge_Portable/releases/latest) 下载压缩包（`Edge_Portable_Win64_...7z` 为 x64，`Edge_Portable_arm64_...7z` 为 Windows on Arm），解压到任意位置。
+1. 从 [Releases](https://github.com/Piracola/Edge_Portable/releases/latest) 下载压缩包（`Edge_Portable_Win64_...7z` 为 x64，`Edge_Portable_arm64_...7z` 为 Windows on Arm；文件名带 `Beta` / `Dev` 的分别对应预览渠道），解压到任意位置。
 2. 运行 `开始.bat` 生成 `Edge.lnk` 快捷方式，之后从快捷方式启动。
 
 <details>

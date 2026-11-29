@@ -21,6 +21,6 @@ jobs:
       builder-repository: Piracola/ChromiumPortable
       builder-ref: ${{ github.event.inputs.builder_ref || 'v2' }}
       config: browser.json
-      targets: edge_stable,edge_arm64
+      targets: edge_stable,edge_arm64,edge_beta,edge_beta_arm64,edge_dev,edge_dev_arm64
       artifact-name: Edge-Portable-Builds
       artifact-retention-days: 15

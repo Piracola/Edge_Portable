@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "assets": {
+    "905719244": {
+      "name": "Edge_Portable_arm64_159.0.4402.72_2026-12-19.7z",
+      "downloadCount": 2
+    },
+    "905719248": {
+      "name": "Edge_Portable_arm64_Beta_160.0.4443.27_2026-12-19.7z",
+      "downloadCount": 0
+    },
+    "905719250": {
+      "name": "Edge_Portable_Win64_Dev_161.0.4465.0_2026-12-19.7z",
+      "downloadCount": 1
+    },
+    "905719252": {
+      "name": "Edge_Portable_arm64_Dev_161.0.4465.0_2026-12-19.7z",
+      "downloadCount": 3
+    },
+    "905719253": {
+      "name": "Edge_Portable_Win64_159.0.4402.72_2026-12-19.7z",
+      "downloadCount": 32
+    },
+    "905719254": {
+      "name": "Edge_Portable_Win64_Beta_160.0.4443.27_2026-12-19.7z",
+      "downloadCount": 0
+    }
+  }
+}

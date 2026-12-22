@@ -24,6 +24,30 @@
     "905719254": {
       "name": "Edge_Portable_Win64_Beta_160.0.4443.27_2026-12-19.7z",
       "downloadCount": 0
+    },
+    "913272533": {
+      "name": "Edge_Portable_Win64_Beta_160.0.4443.27_2026-12-21.7z",
+      "downloadCount": 1
+    },
+    "913272535": {
+      "name": "Edge_Portable_Win64_Dev_161.0.4465.0_2026-12-21.7z",
+      "downloadCount": 2
+    },
+    "913272536": {
+      "name": "Edge_Portable_arm64_Dev_161.0.4465.0_2026-12-21.7z",
+      "downloadCount": 0
+    },
+    "913272537": {
+      "name": "Edge_Portable_arm64_Beta_160.0.4443.27_2026-12-21.7z",
+      "downloadCount": 0
+    },
+    "913272538": {
+      "name": "Edge_Portable_Win64_159.0.4402.72_2026-12-21.7z",
+      "downloadCount": 36
+    },
+    "913272541": {
+      "name": "Edge_Portable_arm64_159.0.4402.72_2026-12-21.7z",
+      "downloadCount": 4
     }
   }
 }
